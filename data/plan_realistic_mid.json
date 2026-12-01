@@ -1,0 +1,934 @@
+{
+  "name": "الخطة الواقعية المعتمدة (متوسط شغل 10.5 س/أ | كفاءة 85% | صعوبة 1.0x)",
+  "status": "OPTIMAL",
+  "config": {
+    "work_hours_per_week": 10.5,
+    "efficiency": 0.85,
+    "difficulty_mult": 1.0,
+    "start_week": 1,
+    "total_weeks": 35
+  },
+  "summary": {
+    "total_study_and_practice_clock_hours": 1366.5,
+    "courses_clock_hours": 917.65,
+    "courses_effective_hours": 780.0,
+    "extra_practice_clock_hours": 448.85,
+    "extra_practice_effective_hours": 381.52,
+    "curriculum_finish_week": 23,
+    "safety_buffer_weeks": 12,
+    "min_cash_egp": 11000.0,
+    "all_constraints_passed": true
+  },
+  "weekly_plan": [
+    {
+      "week": 1,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 30.45,
+        "c2": 13.05,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 25.88,
+        "c2": 11.09,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 2,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 13.05,
+        "c2": 30.45,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 11.09,
+        "c2": 25.88,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 3,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 30.45,
+        "c2": 13.05,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 25.88,
+        "c2": 11.09,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 4,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 13.05,
+        "c2": 30.45,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 11.09,
+        "c2": 25.88,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 5,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 30.45,
+        "c2": 13.05,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 25.88,
+        "c2": 11.09,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 6,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 13.05,
+        "c2": 30.45,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 11.09,
+        "c2": 25.88,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 7,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 30.45,
+        "c2": 13.05,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 25.88,
+        "c2": 11.09,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 8,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 13.05,
+        "c2": 30.45,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 11.09,
+        "c2": 25.88,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 9,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 30.45,
+        "c2": 13.05,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 25.88,
+        "c2": 11.09,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 10,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 30.84,
+        "c2": 12.66,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 26.21,
+        "c2": 10.76,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 11,
+      "season": "summer",
+      "phase": 1,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.29,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.25,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 43.21,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 12,
+      "season": "summer",
+      "phase": 2,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 43.5,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 36.98,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 13,
+      "season": "summer",
+      "phase": 2,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 43.5,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 36.98,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 14,
+      "season": "summer",
+      "phase": 2,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 30.65,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 26.05,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 12.85,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 15,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 30.45,
+        "c5": 13.05,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 25.88,
+        "c5": 11.09,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 16,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 13.05,
+        "c5": 30.45,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 11.09,
+        "c5": 25.88,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 17,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 30.45,
+        "c5": 13.05,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 25.88,
+        "c5": 11.09,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 18,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 13.05,
+        "c5": 14.04,
+        "c6": 16.41
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 11.09,
+        "c5": 11.93,
+        "c6": 13.95
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 19,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 30.45,
+        "c5": 0.0,
+        "c6": 13.05
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 25.88,
+        "c5": 0.0,
+        "c6": 11.09
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 20,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 13.05,
+        "c5": 0.0,
+        "c6": 30.45
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 11.09,
+        "c5": 0.0,
+        "c6": 25.88
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 21,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 30.45,
+        "c5": 0.0,
+        "c6": 13.05
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 25.88,
+        "c5": 0.0,
+        "c6": 11.09
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 22,
+      "season": "summer",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 39.05,
+        "c5": 0.0,
+        "c6": 4.45
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 33.19,
+        "c5": 0.0,
+        "c6": 3.78
+      },
+      "extra_practice_clock_hours": 0.0,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 54.0
+    },
+    {
+      "week": 23,
+      "season": "winter",
+      "phase": 3,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 16.71
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 14.2
+      },
+      "extra_practice_clock_hours": 14.79,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 2.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 24,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 25,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 26,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 27,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 28,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 29,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 30,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 31,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 32,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 33,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 34,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    },
+    {
+      "week": 35,
+      "season": "winter",
+      "phase": 0,
+      "courses_clock_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "courses_effective_hours": {
+        "c1": 0.0,
+        "c2": 0.0,
+        "c3": 0.0,
+        "c4": 0.0,
+        "c5": 0.0,
+        "c6": 0.0
+      },
+      "extra_practice_clock_hours": 31.5,
+      "work_hours": 10.5,
+      "english_hours_fixed": 6.0,
+      "security_hours_extra": 0.0,
+      "capacity_clock_hours": 42.0
+    }
+  ]
+}
