@@ -1,26 +1,33 @@
-def render_sec1_kpis(summary: dict) -> str:
-    total_clock = summary.get("total_clock", 1366.5)
-    courses_eff = summary.get("courses_eff", 780.0)
-    finish_week = summary.get("finish_week", 23)
-    buffer_weeks = summary.get("buffer_weeks", 12)
+from __future__ import annotations
 
+from typing import Any
+
+
+def render_sec1_kpis(kpis: dict[str, Any]) -> str:
+    actual_total = kpis.get("actual_total_clock", 0.0)
+    last_w = kpis.get("last_logged_week", 0)
+    actual_sub = f"منفذ فعليًا: {actual_total}h" + (f" (حتى W{last_w})" if last_w else "")
     return f"""
-    <section id="sec-1-kpis" style="display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:20px;">
-      <div style="background:linear-gradient(180deg,#f8fbff 0%,#ffffff 100%); border:1px solid #dbeafe; padding:12px 14px; text-align:right;">
-        <div style="font-size:11px; color:#475569; margin-bottom:4px; font-weight:600;">إجمالي ساعات المكتب (OR)</div>
-        <div style="font-size:16px; color:#0f172a; font-weight:700; line-height:1.3;">{total_clock}h</div>
+    <section id="sec-1-kpis" class="kpi-grid">
+      <div class="card">
+        <div class="kpi-title">إجمالي ساعات المكتب (OR)</div>
+        <div class="kpi-val">{kpis["total_clock"]}h</div>
+        <div class="kpi-sub">{actual_sub}</div>
       </div>
-      <div style="background:linear-gradient(180deg,#f8fbff 0%,#ffffff 100%); border:1px solid #dbeafe; padding:12px 14px; text-align:right;">
-        <div style="font-size:11px; color:#475569; margin-bottom:4px; font-weight:600;">الكورسات الفعلية (85%)</div>
-        <div style="font-size:16px; color:#0f172a; font-weight:700; line-height:1.3;">{courses_eff}h</div>
+      <div class="card">
+        <div class="kpi-title">الكورسات الفعالة (85%)</div>
+        <div class="kpi-val">{kpis["courses_eff"]}h</div>
+        <div class="kpi-sub">مستهدف الـ 6 كورسات</div>
       </div>
-      <div style="background:linear-gradient(180deg,#f8fbff 0%,#ffffff 100%); border:1px solid #dbeafe; padding:12px 14px; text-align:right;">
-        <div style="font-size:11px; color:#475569; margin-bottom:4px; font-weight:600;">إنهاء المنهج (W_end)</div>
-        <div style="font-size:16px; color:#1e3a8a; font-weight:700; line-height:1.3;">W{finish_week} / 35</div>
+      <div class="card">
+        <div class="kpi-title">إنهاء المنهج (W_end)</div>
+        <div class="kpi-val">W{kpis["finish_week"]} / 35</div>
+        <div class="kpi-sub">نقطة إتمام الكورسات</div>
       </div>
-      <div style="background:linear-gradient(180deg,#f8fbff 0%,#ffffff 100%); border:1px solid #dbeafe; padding:12px 14px; text-align:right;">
-        <div style="font-size:11px; color:#475569; margin-bottom:4px; font-weight:600;">هامش الأمان للتطبيق</div>
-        <div style="font-size:16px; color:#0f172a; font-weight:700; line-height:1.3;">{buffer_weeks} أسبوع</div>
+      <div class="card">
+        <div class="kpi-title">هامش الأمان للتطبيق</div>
+        <div class="kpi-val">{kpis["buffer_weeks"]} أسبوع</div>
+        <div class="kpi-sub">مشاريع ومراجعة وتطبيق</div>
       </div>
     </section>
     """

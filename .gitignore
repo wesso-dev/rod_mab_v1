@@ -1,4 +1,11 @@
+.env
+.env.*
+!.env.example
+data/weeks_log.json
+data/*.bak.json
+data/*.tmp
 __pycache__/
 *.py[cod]
-.env
-data/weeks_log.json
+.venv/
+venv/
+.DS_Store
